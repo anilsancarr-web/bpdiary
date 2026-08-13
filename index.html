@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blood Pressure Diary PDF — Support, Privacy, Terms</title>
+<style>
+  :root {
+    --bg: #FAFAF9; --surface: #FFFFFF; --ink: #1C1917; --muted: #57534E;
+    --line: #E7E5E4; --accent: #0D9488;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#1C1917; --surface:#292524; --ink:#FAFAF9; --muted:#D6D3D1; --line:#44403C; --accent:#2DD4BF; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    /* 19px base: the audience for this app is 65+ */
+    font-size: 19px; line-height: 1.6;
+  }
+  .wrap { max-width: 44rem; margin: 0 auto; padding: 1.5rem 1.25rem 5rem; }
+  header { border-bottom: 1px solid var(--line); padding-bottom: 1rem; margin-bottom: 1.5rem; }
+  h1 { font-size: 1.5rem; margin: 0 0 .25rem; }
+  .sub { color: var(--muted); font-size: 1rem; margin: 0; }
+  nav { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0 0; }
+  nav button {
+    font: inherit; font-size: 1rem; min-height: 44px; padding: .4rem .9rem;
+    border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+    border-radius: 999px; cursor: pointer;
+  }
+  nav button[aria-pressed="true"] { background: var(--accent); color: #fff; border-color: var(--accent); }
+  h2 { font-size: 1.25rem; margin: 2.5rem 0 .5rem; padding-top: .5rem; border-top: 1px solid var(--line); }
+  h3 { font-size: 1.05rem; margin: 1.5rem 0 .35rem; }
+  p, li { margin: .6rem 0; }
+  ul { padding-left: 1.25rem; }
+  a { color: var(--accent); }
+  .note {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: .6rem; padding: .9rem 1rem; margin: 1rem 0;
+  }
+  .updated { color: var(--muted); font-size: .95rem; margin-top: 2.5rem; }
+  [data-lang] { display: none; }
+  [data-lang].active { display: block; }
+  table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 1rem; }
+  th, td { text-align: left; padding: .5rem .4rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Blood Pressure Diary PDF</h1>
+  <p class="sub">Support · Privacy Policy · Terms of Use</p>
+  <nav id="langnav" aria-label="Language">
+    <button data-set="en" aria-pressed="true">English</button>
+    <button data-set="pl" aria-pressed="false">Polski</button>
+    <button data-set="hu" aria-pressed="false">Magyar</button>
+    <button data-set="bg" aria-pressed="false">Български</button>
+    <button data-set="de" aria-pressed="false">Deutsch</button>
+  </nav>
+</header>
+
+<!-- ============================== ENGLISH ============================== -->
+<section data-lang="en" class="active">
+
+  <h2>Support</h2>
+  <p>Write to <a href="mailto:anilsancarr@gmail.com">anilsancarr@gmail.com</a>. Please say which language your app is in and what happened. Replies usually take one to two working days.</p>
+
+  <h3>The app does not show my blood pressure</h3>
+  <p>It is not supposed to. This app is a diary: you measure with your own monitor and type the numbers in. The app stores them and turns them into a document for your doctor. It has no sensor and cannot measure anything.</p>
+
+  <h3>Sending the record to my doctor</h3>
+  <p>Open <strong>History</strong>, then tap <strong>Send PDF</strong> to email or message it, or <strong>Print</strong> to print it directly from your phone. The PDF contains a full table of every reading, grouped by day.</p>
+
+  <h3>I typed a reading wrong</h3>
+  <p>Open <strong>History</strong> and tap the reading. You can correct the numbers or delete it.</p>
+
+  <h3>Changing to a new phone</h3>
+  <p>In <strong>Settings</strong>, tap <strong>Save a backup</strong> and keep the file (email it to yourself, or save it to Files). On the new phone, tap <strong>Restore from a backup</strong>. Because nothing is stored on a server, this file is the only copy — please keep it somewhere safe.</p>
+
+  <h3>Restoring a purchase</h3>
+  <p>On the paywall screen, tap <strong>Restore Purchases</strong>. Use the same Apple ID you bought with. A lifetime purchase can always be restored.</p>
+
+  <h3>Managing or cancelling a subscription</h3>
+  <p>On your iPhone: <strong>Settings → your name → Subscriptions</strong>. A lifetime purchase is not a subscription and does not appear there — there is nothing to cancel.</p>
+
+  <h2>Privacy Policy</h2>
+  <p>Short version: your readings never leave your phone. There is no account and no server.</p>
+
+  <h3>What stays on your device</h3>
+  <p>All of your health information is stored only on your iPhone: blood pressure values, pulse, dates and times, notes, profile names and any photos you attach. It is not uploaded, backed up to us, or shared with anyone. We never see it.</p>
+  <p>A backup file you create is written wherever you choose to put it, and a PDF you export goes wherever you choose to send it. From that point those files are in your hands, not ours.</p>
+
+  <h3>What is collected, and by whom</h3>
+  <p>The app itself collects nothing. There is no analytics, no advertising, and no tracking of any kind.</p>
+  <p>Purchases are the one exception, and they are handled by two companies on our behalf:</p>
+  <table>
+    <tr><th>Who</th><th>What they receive</th><th>Why</th></tr>
+    <tr><td>Apple</td><td>Payment details and purchase records</td><td>Apple processes every App Store purchase. We never see your payment information.</td></tr>
+    <tr><td>RevenueCat, Inc.</td><td>Purchase history, an anonymous app user identifier, device model, operating system version and country</td><td>To confirm that a purchase is valid and to restore it on a new device.</td></tr>
+  </table>
+  <p>None of your blood pressure readings are sent to Apple, to RevenueCat, or to us. Purchase data is not used for advertising and is not sold.</p>
+  <p>RevenueCat's privacy policy: <a href="https://www.revenuecat.com/privacy" rel="noopener">revenuecat.com/privacy</a>.</p>
+
+  <h3>Camera</h3>
+  <p>If you attach a photo of your monitor's display to a reading, the app asks for camera permission. The photo is saved on your device with the reading and is never uploaded. You can refuse the permission and the rest of the app works normally.</p>
+
+  <h3>Your rights</h3>
+  <p>Because we hold none of your health data, there is nothing for us to send you or delete. Deleting the app removes everything it stored, permanently — export a backup first if you want to keep it. For purchase records held by RevenueCat, write to us and we will pass the request on.</p>
+
+  <h3>Children</h3>
+  <p>This app is not directed at children and does not knowingly collect information from them.</p>
+
+  <h2>Terms of Use</h2>
+
+  <h3>This is not a medical device</h3>
+  <div class="note">
+    <p>This app records values that you enter yourself and presents them back to you. <strong>It does not measure your blood pressure, and it does not tell you what your numbers mean.</strong> It performs no diagnosis, no assessment and no monitoring in a medical sense, and it gives no advice or warnings.</p>
+    <p>Only a qualified clinician can interpret your readings. Never delay seeking medical advice because of anything you see in this app.</p>
+  </div>
+
+  <h3>Purchases</h3>
+  <ul>
+    <li><strong>Lifetime</strong> is a one-time purchase. It does not renew, there is nothing to cancel, and it can be restored on any device using the same Apple ID.</li>
+    <li><strong>Monthly</strong> is an auto-renewing subscription. It renews until you cancel it in your Apple ID subscription settings, at least 24 hours before the period ends.</li>
+    <li>Payment is charged to your Apple ID. Refunds are handled by Apple, not by us.</li>
+  </ul>
+
+  <h3>Your data is your responsibility</h3>
+  <p>Everything is stored on your device and nowhere else. We cannot recover your readings if you lose, reset or damage your phone, or if you delete the app. Please export a backup regularly.</p>
+
+  <h3>No warranty</h3>
+  <p>The app is provided as it is, without warranty of any kind. To the extent permitted by law, we are not liable for any loss arising from its use. Nothing here limits rights you have under mandatory consumer protection law in your country.</p>
+
+  <h3>Contact</h3>
+  <p>Anıl Sancar — <a href="mailto:anilsancarr@gmail.com">anilsancarr@gmail.com</a></p>
+
+  <p class="updated">Last updated: 13 August 2026</p>
+</section>
+
+<!-- ============================== POLSKI ============================== -->
+<section data-lang="pl">
+
+  <h2>Pomoc</h2>
+  <p>Napisz na <a href="mailto:anilsancarr@gmail.com">anilsancarr@gmail.com</a>. Podaj, w jakim języku masz aplikację i co się stało. Odpowiadamy zwykle w ciągu jednego–dwóch dni roboczych.</p>
+
+  <h3>Aplikacja nie pokazuje mojego ciśnienia</h3>
+  <p>I nie powinna. To jest dzienniczek: mierzysz własnym ciśnieniomierzem i wpisujesz wyniki. Aplikacja je zapamiętuje i zamienia w dokument dla lekarza. Nie ma czujnika i niczego nie mierzy.</p>
+
+  <h3>Wysłanie zapisu do lekarza</h3>
+  <p>Otwórz <strong>Historię</strong> i dotknij <strong>Wyślij PDF</strong>, aby wysłać mailem lub wiadomością, albo <strong>Drukuj</strong>, aby wydrukować prosto z telefonu. PDF zawiera pełną tabelę wszystkich pomiarów, pogrupowaną po dniach.</p>
+
+  <h3>Wpisałem zły pomiar</h3>
+  <p>Otwórz <strong>Historię</strong> i dotknij tego pomiaru. Możesz poprawić liczby albo go usunąć.</p>
+
+  <h3>Zmiana telefonu</h3>
+  <p>W <strong>Ustawieniach</strong> dotknij <strong>Zapisz kopię</strong> i zachowaj plik (wyślij go sobie mailem albo zapisz w Plikach). Na nowym telefonie dotknij <strong>Przywróć z kopii</strong>. Ponieważ nic nie jest przechowywane na serwerze, ten plik jest jedyną kopią — trzymaj go w bezpiecznym miejscu.</p>
+
+  <h3>Przywracanie zakupu</h3>
+  <p>Na ekranie zakupu dotknij <strong>Przywróć zakupy</strong>. Użyj tego samego Apple ID, którym kupowałeś. Zakup dożywotni zawsze można przywrócić.</p>
+
+  <h3>Zarządzanie subskrypcją</h3>
+  <p>Na iPhonie: <strong>Ustawienia → Twoje imię → Subskrypcje</strong>. Zakup dożywotni nie jest subskrypcją i tam się nie pojawi — nie ma czego anulować.</p>
+
+  <h2>Polityka prywatności</h2>
+  <p>Krótko: Twoje pomiary nigdy nie opuszczają telefonu. Nie ma konta ani serwera.</p>
+
+  <h3>Co zostaje na Twoim urządzeniu</h3>
+  <p>Wszystkie dane zdrowotne są przechowywane wyłącznie na Twoim iPhonie: wartości ciśnienia, tętno, daty i godziny, notatki, nazwy profili oraz dołączone zdjęcia. Nic nie jest wysyłane, kopiowane do nas ani udostępniane. Nigdy tego nie widzimy.</p>
+  <p>Kopia zapasowa zapisuje się tam, gdzie ją umieścisz, a wyeksportowany PDF trafia tam, gdzie go wyślesz. Od tego momentu te pliki są w Twoich rękach, nie w naszych.</p>
+
+  <h3>Co jest zbierane i przez kogo</h3>
+  <p>Sama aplikacja nie zbiera niczego. Nie ma analityki, reklam ani żadnego śledzenia.</p>
+  <p>Wyjątkiem są zakupy, obsługiwane przez dwie firmy w naszym imieniu:</p>
+  <table>
+    <tr><th>Kto</th><th>Co otrzymuje</th><th>Po co</th></tr>
+    <tr><td>Apple</td><td>Dane płatności i zapisy zakupów</td><td>Apple obsługuje każdy zakup w App Store. Nigdy nie widzimy Twoich danych płatniczych.</td></tr>
+    <tr><td>RevenueCat, Inc.</td><td>Historia zakupów, anonimowy identyfikator użytkownika, model urządzenia, wersja systemu i kraj</td><td>Aby potwierdzić ważność zakupu i przywrócić go na nowym urządzeniu.</td></tr>
+  </table>
+  <p>Żaden Twój pomiar ciśnienia nie trafia do Apple, do RevenueCat ani do nas. Dane o zakupach nie służą reklamie i nie są sprzedawane.</p>
+  <p>Polityka prywatności RevenueCat: <a href="https://www.revenuecat.com/privacy" rel="noopener">revenuecat.com/privacy</a>.</p>
+
+  <h3>Aparat</h3>
+  <p>Jeśli dołączasz zdjęcie wyświetlacza ciśnieniomierza, aplikacja prosi o dostęp do aparatu. Zdjęcie zapisuje się na urządzeniu razem z pomiarem i nigdy nie jest wysyłane. Możesz odmówić — reszta aplikacji działa normalnie.</p>
+
+  <h3>Twoje prawa</h3>
+  <p>Ponieważ nie przechowujemy żadnych Twoich danych zdrowotnych, nie mamy Ci czego wysłać ani co usunąć. Usunięcie aplikacji trwale kasuje wszystko, co zapisała — najpierw zrób kopię, jeśli chcesz ją zachować. W sprawie danych o zakupach u RevenueCat napisz do nas, a przekażemy żądanie dalej.</p>
+
+  <h3>Dzieci</h3>
+  <p>Aplikacja nie jest skierowana do dzieci i świadomie nie zbiera od nich informacji.</p>
+
+  <h2>Warunki korzystania</h2>
+
+  <h3>To nie jest wyrób medyczny</h3>
+  <div class="note">
+    <p>Aplikacja zapisuje wartości, które sam wprowadzasz, i pokazuje je z powrotem. <strong>Nie mierzy ciśnienia i nie mówi, co oznaczają Twoje wyniki.</strong> Nie stawia diagnozy, nie ocenia, nie monitoruje w sensie medycznym i nie udziela porad ani ostrzeżeń.</p>
+    <p>Tylko lekarz może zinterpretować Twoje wyniki. Nigdy nie odkładaj kontaktu z lekarzem z powodu czegokolwiek, co widzisz w tej aplikacji.</p>
+  </div>
+
+  <h3>Zakupy</h3>
+  <ul>
+    <li><strong>Dożywotni</strong> to zakup jednorazowy. Nie odnawia się, nie ma czego anulować i można go przywrócić na każdym urządzeniu z tym samym Apple ID.</li>
+    <li><strong>Miesięczny</strong> to subskrypcja odnawiana automatycznie. Odnawia się, dopóki nie anulujesz jej w ustawieniach Apple ID, co najmniej 24 godziny przed końcem okresu.</li>
+    <li>Płatność obciąża Twoje Apple ID. Zwroty obsługuje Apple, nie my.</li>
+  </ul>
+
+  <h3>Twoje dane to Twoja odpowiedzialność</h3>
+  <p>Wszystko jest zapisane na Twoim urządzeniu i nigdzie indziej. Nie odzyskamy Twoich pomiarów, jeśli zgubisz, zresetujesz lub uszkodzisz telefon albo usuniesz aplikację. Rób regularnie kopie zapasowe.</p>
+
+  <h3>Brak gwarancji</h3>
+  <p>Aplikacja jest udostępniana taka, jaka jest, bez żadnych gwarancji. W zakresie dozwolonym przez prawo nie odpowiadamy za szkody wynikłe z jej użycia. Nic tutaj nie ogranicza Twoich praw wynikających z bezwzględnie obowiązujących przepisów o ochronie konsumentów.</p>
+
+  <h3>Kontakt</h3>
+  <p>Anıl Sancar — <a href="mailto:anilsancarr@gmail.com">anilsancarr@gmail.com</a></p>
+
+  <p class="updated">Ostatnia aktualizacja: 13 sierpnia 2026</p>
+</section>
+
+<!-- ============================== MAGYAR ============================== -->
+<section data-lang="hu">
+
+  <h2>Támogatás</h2>
+  <p>Írjon a <a href="mailto:anilsancarr@gmail.com">anilsancarr@gmail.com</a> címre. Kérjük, adja meg, milyen nyelven használja az alkalmazást, és mi történt. Általában egy-két munkanapon belül válaszolunk.</p>
+
+  <h3>Az alkalmazás nem mutatja a vérnyomásomat</h3>
+  <p>Nem is kell. Ez egy napló: Ön a saját mérőjével mér, és beírja a számokat. Az alkalmazás eltárolja őket, és dokumentumot készít belőlük az orvosának. Nincs érzékelője, és semmit nem mér.</p>
+
+  <h3>A napló elküldése az orvosnak</h3>
+  <p>Nyissa meg az <strong>Előzményeket</strong>, majd koppintson a <strong>PDF küldése</strong> gombra e-mailhez vagy üzenethez, illetve a <strong>Nyomtatás</strong> gombra, hogy közvetlenül a telefonjáról nyomtasson. A PDF minden mérést tartalmazó teljes táblázat, napokra bontva.</p>
+
+  <h3>Rosszul írtam be egy mérést</h3>
+  <p>Nyissa meg az <strong>Előzményeket</strong> és koppintson a mérésre. Javíthatja a számokat vagy törölheti.</p>
+
+  <h3>Új telefonra váltás</h3>
+  <p>A <strong>Beállításokban</strong> koppintson a <strong>Biztonsági mentés</strong> gombra, és őrizze meg a fájlt (küldje el magának e-mailben, vagy mentse a Fájlokba). Az új telefonon koppintson a <strong>Visszaállítás mentésből</strong> gombra. Mivel semmi nem tárolódik szerveren, ez a fájl az egyetlen másolat — tartsa biztonságos helyen.</p>
+
+  <h3>Vásárlás visszaállítása</h3>
+  <p>A vásárlási képernyőn koppintson a <strong>Vásárlások visszaállítása</strong> gombra. Ugyanazt az Apple ID-t használja, amellyel vásárolt. Az örökre szóló vásárlás mindig visszaállítható.</p>
+
+  <h3>Előfizetés kezelése</h3>
+  <p>iPhone-on: <strong>Beállítások → az Ön neve → Előfizetések</strong>. Az örökre szóló vásárlás nem előfizetés, és nem jelenik meg ott — nincs mit lemondani.</p>
+
+  <h2>Adatvédelmi tájékoztató</h2>
+  <p>Röviden: a mérései soha nem hagyják el a telefonját. Nincs fiók és nincs szerver.</p>
+
+  <h3>Ami a készülékén marad</h3>
+  <p>Minden egészségügyi adata kizárólag az Ön iPhone-ján tárolódik: vérnyomásértékek, pulzus, dátumok és időpontok, jegyzetek, profilnevek és a csatolt fényképek. Semmi nem kerül feltöltésre, hozzánk mentésre vagy megosztásra. Mi soha nem látjuk.</p>
+  <p>Az Ön által készített mentés oda kerül, ahová teszi, az exportált PDF pedig oda, ahová küldi. Ettől kezdve ezek a fájlok az Ön kezében vannak, nem a miénkben.</p>
+
+  <h3>Mit gyűjtenek és kik</h3>
+  <p>Maga az alkalmazás semmit nem gyűjt. Nincs analitika, nincs hirdetés, és semmilyen nyomon követés nincs.</p>
+  <p>A vásárlás az egyetlen kivétel, amit két cég kezel a nevünkben:</p>
+  <table>
+    <tr><th>Ki</th><th>Mit kap</th><th>Miért</th></tr>
+    <tr><td>Apple</td><td>Fizetési adatok és vásárlási nyilvántartás</td><td>Az Apple bonyolít minden App Store vásárlást. Fizetési adatait mi soha nem látjuk.</td></tr>
+    <tr><td>RevenueCat, Inc.</td><td>Vásárlási előzmények, névtelen felhasználói azonosító, készüléktípus, rendszerverzió és ország</td><td>A vásárlás érvényességének megerősítéséhez és új készüléken való visszaállításához.</td></tr>
+  </table>
+  <p>Egyetlen vérnyomásmérése sem jut el az Apple-höz, a RevenueCathez vagy hozzánk. A vásárlási adatokat nem használjuk hirdetésre és nem adjuk el.</p>
+  <p>A RevenueCat adatvédelmi tájékoztatója: <a href="https://www.revenuecat.com/privacy" rel="noopener">revenuecat.com/privacy</a>.</p>
+
+  <h3>Kamera</h3>
+  <p>Ha fényképet csatol a mérője kijelzőjéről, az alkalmazás kamera-engedélyt kér. A fénykép a méréssel együtt a készülékén tárolódik, és soha nem kerül feltöltésre. Megtagadhatja az engedélyt, az alkalmazás többi része normálisan működik.</p>
+
+  <h3>Az Ön jogai</h3>
+  <p>Mivel semmilyen egészségügyi adatát nem tároljuk, nincs mit elküldenünk vagy törölnünk. Az alkalmazás törlése véglegesen eltávolít mindent, amit tárolt — előbb készítsen mentést, ha meg akarja őrizni. A RevenueCatnél tárolt vásárlási adatokkal kapcsolatban írjon nekünk, és továbbítjuk a kérést.</p>
+
+  <h3>Gyermekek</h3>
+  <p>Az alkalmazás nem gyermekeknek szól, és tudatosan nem gyűjt tőlük információt.</p>
+
+  <h2>Felhasználási feltételek</h2>
+
+  <h3>Ez nem orvostechnikai eszköz</h3>
+  <div class="note">
+    <p>Az alkalmazás az Ön által megadott értékeket rögzíti, és visszamutatja azokat. <strong>Nem méri a vérnyomását, és nem mondja meg, mit jelentenek a számai.</strong> Nem állít fel diagnózist, nem értékel, orvosi értelemben nem monitoroz, és nem ad tanácsot vagy figyelmeztetést.</p>
+    <p>A méréseit csak szakorvos értelmezheti. Soha ne halassza el az orvosi tanácsadást azért, amit ebben az alkalmazásban lát.</p>
+  </div>
+
+  <h3>Vásárlások</h3>
+  <ul>
+    <li>Az <strong>örökre szóló</strong> egyszeri vásárlás. Nem újul meg, nincs mit lemondani, és bármely készüléken visszaállítható ugyanazzal az Apple ID-val.</li>
+    <li>A <strong>havi</strong> automatikusan megújuló előfizetés. Addig újul meg, amíg le nem mondja az Apple ID beállításaiban, legalább 24 órával az időszak vége előtt.</li>
+    <li>A fizetés az Ön Apple ID-ját terheli. A visszatérítést az Apple intézi, nem mi.</li>
+  </ul>
+
+  <h3>Az adatai az Ön felelőssége</h3>
+  <p>Minden a készülékén tárolódik és sehol máshol. Nem tudjuk visszaállítani a méréseit, ha elveszíti, visszaállítja vagy megsérül a telefonja, vagy ha törli az alkalmazást. Készítsen rendszeresen mentést.</p>
+
+  <h3>Nincs garancia</h3>
+  <p>Az alkalmazást úgy nyújtjuk, ahogy van, mindenféle garancia nélkül. A jogszabályok által megengedett mértékben nem felelünk a használatából eredő károkért. Semmi itt nem korlátozza az Ön kötelező fogyasztóvédelmi jogszabályokból eredő jogait.</p>
+
+  <h3>Kapcsolat</h3>
+  <p>Anıl Sancar — <a href="mailto:anilsancarr@gmail.com">anilsancarr@gmail.com</a></p>
+
+  <p class="updated">Utolsó frissítés: 2026. augusztus 13.</p>
+</section>
+
+<!-- ============================== БЪЛГАРСКИ ============================== -->
+<section data-lang="bg">
+
+  <h2>Поддръжка</h2>
+  <p>Пишете на <a href="mailto:anilsancarr@gmail.com">anilsancarr@gmail.com</a>. Моля, посочете на какъв език е приложението ви и какво се е случило. Отговаряме обикновено в рамките на един-два работни дни.</p>
+
+  <h3>Приложението не показва кръвното ми налягане</h3>
+  <p>И не трябва. Това е дневник: вие измервате със собствения си апарат и въвеждате числата. Приложението ги запазва и ги превръща в документ за вашия лекар. То няма сензор и не измерва нищо.</p>
+
+  <h3>Изпращане на записа до лекаря</h3>
+  <p>Отворете <strong>История</strong> и докоснете <strong>Изпрати PDF</strong> за имейл или съобщение, или <strong>Печат</strong>, за да отпечатате директно от телефона. PDF съдържа пълна таблица с всички измервания, групирани по дни.</p>
+
+  <h3>Въведох грешно измерване</h3>
+  <p>Отворете <strong>История</strong> и докоснете измерването. Можете да поправите числата или да го изтриете.</p>
+
+  <h3>Смяна на телефона</h3>
+  <p>В <strong>Настройки</strong> докоснете <strong>Запази резервно копие</strong> и запазете файла (изпратете си го по имейл или го запишете във Файлове). На новия телефон докоснете <strong>Възстанови от копие</strong>. Тъй като нищо не се съхранява на сървър, този файл е единственото копие — пазете го на сигурно място.</p>
+
+  <h3>Възстановяване на покупка</h3>
+  <p>На екрана за покупка докоснете <strong>Възстанови покупките</strong>. Използвайте същия Apple ID, с който сте купили. Доживотната покупка винаги може да бъде възстановена.</p>
+
+  <h3>Управление на абонамент</h3>
+  <p>На iPhone: <strong>Настройки → вашето име → Абонаменти</strong>. Доживотната покупка не е абонамент и не се появява там — няма какво да отменяте.</p>
+
+  <h2>Политика за поверителност</h2>
+  <p>Накратко: измерванията ви никога не напускат телефона. Няма регистрация и няма сървър.</p>
+
+  <h3>Какво остава на устройството ви</h3>
+  <p>Цялата ви здравна информация се съхранява само на вашия iPhone: стойности на кръвното налягане, пулс, дати и часове, бележки, имена на профили и прикачените снимки. Нищо не се качва, не се копира при нас и не се споделя. Ние никога не го виждаме.</p>
+  <p>Резервното копие, което създавате, отива там, където го поставите, а експортираният PDF — там, където го изпратите. От този момент тези файлове са във вашите ръце, не в нашите.</p>
+
+  <h3>Какво се събира и от кого</h3>
+  <p>Самото приложение не събира нищо. Няма анализи, няма реклами и няма никакво проследяване.</p>
+  <p>Покупките са единственото изключение и се обработват от две компании от наше име:</p>
+  <table>
+    <tr><th>Кой</th><th>Какво получава</th><th>Защо</th></tr>
+    <tr><td>Apple</td><td>Платежни данни и записи за покупки</td><td>Apple обработва всяка покупка в App Store. Ние никога не виждаме платежната ви информация.</td></tr>
+    <tr><td>RevenueCat, Inc.</td><td>История на покупките, анонимен потребителски идентификатор, модел на устройството, версия на системата и държава</td><td>За потвърждаване на валидността на покупката и възстановяването ѝ на ново устройство.</td></tr>
+  </table>
+  <p>Нито едно ваше измерване не се изпраща до Apple, до RevenueCat или до нас. Данните за покупки не се използват за реклама и не се продават.</p>
+  <p>Политика за поверителност на RevenueCat: <a href="https://www.revenuecat.com/privacy" rel="noopener">revenuecat.com/privacy</a>.</p>
+
+  <h3>Камера</h3>
+  <p>Ако прикачите снимка на дисплея на апарата си, приложението иска разрешение за камерата. Снимката се запазва на устройството ви заедно с измерването и никога не се качва. Можете да откажете разрешението и останалата част от приложението работи нормално.</p>
+
+  <h3>Вашите права</h3>
+  <p>Тъй като не съхраняваме никакви ваши здравни данни, няма какво да ви изпратим или изтрием. Изтриването на приложението премахва завинаги всичко, което е запазило — първо направете копие, ако искате да го запазите. За данните за покупки при RevenueCat пишете ни и ще предадем искането.</p>
+
+  <h3>Деца</h3>
+  <p>Приложението не е насочено към деца и не събира съзнателно информация от тях.</p>
+
+  <h2>Условия за ползване</h2>
+
+  <h3>Това не е медицинско изделие</h3>
+  <div class="note">
+    <p>Приложението записва стойности, които сами въвеждате, и ви ги показва обратно. <strong>То не измерва кръвното ви налягане и не ви казва какво означават числата ви.</strong> Не поставя диагноза, не оценява, не наблюдава в медицински смисъл и не дава съвети или предупреждения.</p>
+    <p>Само квалифициран лекар може да тълкува измерванията ви. Никога не отлагайте търсенето на медицински съвет заради нещо, което виждате в това приложение.</p>
+  </div>
+
+  <h3>Покупки</h3>
+  <ul>
+    <li><strong>Доживотната</strong> е еднократна покупка. Не се подновява, няма какво да се отменя и може да бъде възстановена на всяко устройство със същия Apple ID.</li>
+    <li><strong>Месечният</strong> е автоматично подновяващ се абонамент. Подновява се, докато не го отмените в настройките на Apple ID, най-малко 24 часа преди края на периода.</li>
+    <li>Плащането се начислява към вашия Apple ID. Възстановяванията се обработват от Apple, не от нас.</li>
+  </ul>
+
+  <h3>Данните ви са ваша отговорност</h3>
+  <p>Всичко се съхранява на вашето устройство и никъде другаде. Не можем да възстановим измерванията ви, ако загубите, нулирате или повредите телефона си, или ако изтриете приложението. Правете редовно резервни копия.</p>
+
+  <h3>Без гаранция</h3>
+  <p>Приложението се предоставя такова, каквото е, без каквато и да е гаранция. Доколкото законът позволява, не носим отговорност за загуби, произтичащи от използването му. Нищо тук не ограничава правата ви по задължителното законодателство за защита на потребителите.</p>
+
+  <h3>Контакт</h3>
+  <p>Anıl Sancar — <a href="mailto:anilsancarr@gmail.com">anilsancarr@gmail.com</a></p>
+
+  <p class="updated">Последна актуализация: 13 август 2026 г.</p>
+</section>
+
+<!-- ============================== DEUTSCH ============================== -->
+<section data-lang="de">
+
+  <h2>Support</h2>
+  <p>Schreiben Sie an <a href="mailto:anilsancarr@gmail.com">anilsancarr@gmail.com</a>. Bitte nennen Sie die Sprache Ihrer App und was passiert ist. Wir antworten in der Regel innerhalb von ein bis zwei Werktagen.</p>
+
+  <h3>Die App zeigt meinen Blutdruck nicht an</h3>
+  <p>Das soll sie auch nicht. Diese App ist ein Tagebuch: Sie messen mit Ihrem eigenen Gerät und tragen die Werte ein. Die App speichert sie und macht daraus ein Dokument für Ihre Praxis. Sie hat keinen Sensor und misst nichts.</p>
+
+  <h3>Die Aufzeichnung an die Praxis senden</h3>
+  <p>Öffnen Sie den <strong>Verlauf</strong> und tippen Sie auf <strong>PDF senden</strong>, um sie per E-Mail oder Nachricht zu verschicken, oder auf <strong>Drucken</strong>, um direkt vom Telefon zu drucken. Das PDF enthält eine vollständige Tabelle aller Werte, nach Tagen gruppiert.</p>
+
+  <h3>Ich habe einen Wert falsch eingetragen</h3>
+  <p>Öffnen Sie den <strong>Verlauf</strong> und tippen Sie auf die Messung. Sie können die Zahlen korrigieren oder sie löschen.</p>
+
+  <h3>Wechsel auf ein neues Telefon</h3>
+  <p>Tippen Sie in den <strong>Einstellungen</strong> auf <strong>Sicherung speichern</strong> und bewahren Sie die Datei auf (schicken Sie sie sich selbst per E-Mail oder speichern Sie sie in Dateien). Tippen Sie auf dem neuen Telefon auf <strong>Aus Sicherung laden</strong>. Da nichts auf einem Server liegt, ist diese Datei die einzige Kopie — bewahren Sie sie sicher auf.</p>
+
+  <h3>Einen Kauf wiederherstellen</h3>
+  <p>Tippen Sie auf dem Kaufbildschirm auf <strong>Käufe wiederherstellen</strong>. Verwenden Sie dieselbe Apple-ID wie beim Kauf. Ein einmaliger Kauf lässt sich immer wiederherstellen.</p>
+
+  <h3>Abo verwalten oder kündigen</h3>
+  <p>Auf dem iPhone: <strong>Einstellungen → Ihr Name → Abonnements</strong>. Der einmalige Kauf ist kein Abo und erscheint dort nicht — es gibt nichts zu kündigen.</p>
+
+  <h2>Datenschutzerklärung</h2>
+  <p>Kurz gesagt: Ihre Messwerte verlassen Ihr Telefon nie. Es gibt kein Konto und keinen Server.</p>
+
+  <h3>Was auf Ihrem Gerät bleibt</h3>
+  <p>Alle Ihre Gesundheitsdaten werden ausschließlich auf Ihrem iPhone gespeichert: Blutdruckwerte, Puls, Datum und Uhrzeit, Notizen, Profilnamen und angehängte Fotos. Nichts wird hochgeladen, zu uns gesichert oder weitergegeben. Wir sehen es nie.</p>
+  <p>Eine von Ihnen erstellte Sicherung wird dort abgelegt, wo Sie sie hinlegen, und ein exportiertes PDF geht dorthin, wohin Sie es senden. Ab diesem Punkt liegen diese Dateien in Ihren Händen, nicht in unseren.</p>
+
+  <h3>Was erhoben wird und von wem</h3>
+  <p>Die App selbst erhebt nichts. Es gibt keine Analyse, keine Werbung und kein Tracking jeglicher Art.</p>
+  <p>Käufe sind die einzige Ausnahme; sie werden von zwei Unternehmen in unserem Auftrag abgewickelt:</p>
+  <table>
+    <tr><th>Wer</th><th>Was übermittelt wird</th><th>Wozu</th></tr>
+    <tr><td>Apple</td><td>Zahlungsdaten und Kaufaufzeichnungen</td><td>Apple wickelt jeden App-Store-Kauf ab. Wir sehen Ihre Zahlungsdaten nie.</td></tr>
+    <tr><td>RevenueCat, Inc.</td><td>Kaufhistorie, eine anonyme Nutzerkennung, Gerätemodell, Systemversion und Land</td><td>Um die Gültigkeit eines Kaufs zu bestätigen und ihn auf einem neuen Gerät wiederherzustellen.</td></tr>
+  </table>
+  <p>Keiner Ihrer Blutdruckwerte gelangt zu Apple, zu RevenueCat oder zu uns. Kaufdaten werden nicht für Werbung genutzt und nicht verkauft.</p>
+  <p>Datenschutzerklärung von RevenueCat: <a href="https://www.revenuecat.com/privacy" rel="noopener">revenuecat.com/privacy</a>.</p>
+
+  <h3>Kamera</h3>
+  <p>Wenn Sie ein Foto der Anzeige Ihres Messgeräts anhängen, fragt die App nach der Kameraberechtigung. Das Foto wird zusammen mit der Messung auf Ihrem Gerät gespeichert und nie hochgeladen. Sie können die Berechtigung ablehnen; der Rest der App funktioniert normal.</p>
+
+  <h3>Ihre Rechte</h3>
+  <p>Da wir keine Ihrer Gesundheitsdaten speichern, gibt es für uns nichts zu übermitteln oder zu löschen. Das Löschen der App entfernt endgültig alles, was sie gespeichert hat — erstellen Sie vorher eine Sicherung, wenn Sie die Daten behalten möchten. Für bei RevenueCat gespeicherte Kaufdaten schreiben Sie uns; wir leiten die Anfrage weiter.</p>
+
+  <h3>Kinder</h3>
+  <p>Diese App richtet sich nicht an Kinder und erhebt wissentlich keine Daten von ihnen.</p>
+
+  <h2>Nutzungsbedingungen</h2>
+
+  <h3>Dies ist kein Medizinprodukt</h3>
+  <div class="note">
+    <p>Die App speichert Werte, die Sie selbst eingeben, und zeigt sie Ihnen wieder an. <strong>Sie misst Ihren Blutdruck nicht und sagt Ihnen nicht, was Ihre Werte bedeuten.</strong> Sie stellt keine Diagnose, nimmt keine Bewertung vor, überwacht nichts im medizinischen Sinne und gibt keine Ratschläge oder Warnungen.</p>
+    <p>Nur eine Ärztin oder ein Arzt kann Ihre Werte deuten. Verschieben Sie niemals ärztlichen Rat wegen etwas, das Sie in dieser App sehen.</p>
+  </div>
+
+  <h3>Käufe</h3>
+  <ul>
+    <li><strong>Einmalig</strong> ist ein einmaliger Kauf. Er verlängert sich nicht, es gibt nichts zu kündigen, und er kann auf jedem Gerät mit derselben Apple-ID wiederhergestellt werden.</li>
+    <li><strong>Monatlich</strong> ist ein sich automatisch verlängerndes Abo. Es verlängert sich, bis Sie es in Ihren Apple-ID-Einstellungen kündigen, mindestens 24 Stunden vor Ende des Zeitraums.</li>
+    <li>Die Zahlung wird Ihrer Apple-ID belastet. Erstattungen wickelt Apple ab, nicht wir.</li>
+  </ul>
+
+  <h3>Ihre Daten liegen in Ihrer Verantwortung</h3>
+  <p>Alles wird auf Ihrem Gerät gespeichert und sonst nirgends. Wir können Ihre Werte nicht wiederherstellen, wenn Sie Ihr Telefon verlieren, zurücksetzen oder beschädigen oder die App löschen. Bitte erstellen Sie regelmäßig eine Sicherung.</p>
+
+  <h3>Keine Gewährleistung</h3>
+  <p>Die App wird so bereitgestellt, wie sie ist, ohne jegliche Gewährleistung. Soweit gesetzlich zulässig, haften wir nicht für Schäden aus ihrer Nutzung. Nichts hiervon schränkt Ihre Rechte aus zwingendem Verbraucherschutzrecht ein.</p>
+
+  <h3>Kontakt</h3>
+  <p>Anıl Sancar — <a href="mailto:anilsancarr@gmail.com">anilsancarr@gmail.com</a></p>
+
+  <p class="updated">Zuletzt aktualisiert: 13. August 2026</p>
+</section>
+
+</div>
+
+<script>
+  // Deep links so the app and the store can point at one language:
+  //   .../#pl  ·  .../#de
+  var nav = document.getElementById('langnav');
+  function setLang(code) {
+    document.querySelectorAll('[data-lang]').forEach(function (s) {
+      s.classList.toggle('active', s.getAttribute('data-lang') === code);
+    });
+    nav.querySelectorAll('button').forEach(function (b) {
+      b.setAttribute('aria-pressed', String(b.getAttribute('data-set') === code));
+    });
+    document.documentElement.lang = code;
+  }
+  nav.addEventListener('click', function (e) {
+    var code = e.target && e.target.getAttribute('data-set');
+    if (code) { setLang(code); history.replaceState(null, '', '#' + code); }
+  });
+  var initial = (location.hash || '').replace('#', '');
+  var supported = ['en', 'pl', 'hu', 'bg', 'de'];
+  if (supported.indexOf(initial) === -1) {
+    initial = supported.indexOf((navigator.language || 'en').slice(0, 2).toLowerCase()) > -1
+      ? (navigator.language || 'en').slice(0, 2).toLowerCase() : 'en';
+  }
+  setLang(initial);
+</script>
+</body>
+</html>
